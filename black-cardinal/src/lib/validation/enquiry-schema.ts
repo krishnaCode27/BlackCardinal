@@ -9,6 +9,7 @@ export const enquirySchema = z.object({
   budget: z.string().max(80).optional().default(""),
   message: z.string().trim().min(10).max(3000),
   contactMethod: z.enum(["Email", "Phone", "WhatsApp"]).default("Email"),
+  privacyConsent: z.literal("accepted"),
   sourcePage: z.string().max(500).optional().default(""),
   referralSource: z.string().max(500).optional().default(""),
   utm: z.record(z.string(), z.string()).optional().default({})

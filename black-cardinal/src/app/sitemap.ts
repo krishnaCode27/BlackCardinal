@@ -3,7 +3,7 @@ import { services } from "@/config/services";
 import { siteConfig } from "@/config/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const pages = ["", "/about", "/services", "/contact", "/work", "/influencers", ...services.map((service) => `/services/${service.slug}`)];
+  const pages = ["", "/about", "/services", "/contact", "/work", "/influencers", "/terms-and-conditions", "/privacy-policy", ...services.map((service) => `/services/${service.slug}`)];
   return pages.map((path) => ({
     url: `${siteConfig.url}${path}`,
     lastModified: new Date(),

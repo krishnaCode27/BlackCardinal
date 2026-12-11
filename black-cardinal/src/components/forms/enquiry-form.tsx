@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useState } from "react";
+import Link from "next/link";
 import { services } from "@/config/services";
 
 export function EnquiryForm({ initialService = "" }: { initialService?: string }) {
@@ -52,11 +53,15 @@ export function EnquiryForm({ initialService = "" }: { initialService?: string }
       </div>
       <label>Preferred contact method<select name="contactMethod" defaultValue="Email"><option>Email</option><option>Phone</option><option>WhatsApp</option></select></label>
       <label>Tell us about your project<textarea name="message" required minLength={10} maxLength={3000} rows={5} placeholder="What are you looking to achieve?" /></label>
+      <label className="consent-row">
+        <input name="privacyConsent" type="checkbox" value="accepted" required />
+        <span>I agree that Black Cardinal may use these details to respond to my enquiry. Read the <Link href="/privacy-policy">Privacy Policy</Link>.</span>
+      </label>
       <button className="button" disabled={busy} aria-busy={busy}>
         {busy ? "Sending…" : "Send enquiry"} <span aria-hidden="true">↗</span>
       </button>
       <p className="form-status" role="status" aria-live="polite">{status}</p>
-      <p className="fine-print">Your information is used only to respond to your enquiry.</p>
+      <p className="fine-print">Your enquiry information is handled according to our <Link href="/privacy-policy">Privacy Policy</Link>.</p>
     </form>
   );
 }

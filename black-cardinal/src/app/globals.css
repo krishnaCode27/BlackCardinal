@@ -4980,6 +4980,33 @@ a.contact-detail-card:hover {
   letter-spacing: 0.15px;
 }
 
+.enquiry-form .consent-row {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 10px;
+  color: #a5a5a5;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.enquiry-form .consent-row input {
+  width: 16px;
+  min-width: 16px;
+  min-height: 16px;
+  margin-top: 2px;
+  padding: 0;
+  accent-color: #e32636;
+}
+
+.enquiry-form .consent-row a,
+.enquiry-form .fine-print a {
+  color: #e32636;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .enquiry-form input,
 .enquiry-form select,
 .enquiry-form textarea {

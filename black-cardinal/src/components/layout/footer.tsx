@@ -315,6 +315,9 @@ export function Footer() {
           <div className="flex items-center gap-3 flex-wrap justify-center sm:justify-end">
             <span>Founded by Krishna Gupta &amp; Prem Gupta</span>
             <span className="text-white/20" aria-hidden="true">|</span>
+            <Link href="/privacy-policy" className="hover:text-white transition-colors">Privacy</Link>
+            <Link href="/terms-and-conditions" className="hover:text-white transition-colors">Terms</Link>
+            <span className="text-white/20" aria-hidden="true">|</span>
             <button
               type="button"
               onClick={scrollToTop}
