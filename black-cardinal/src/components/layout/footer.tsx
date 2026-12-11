@@ -177,6 +177,8 @@ export function Footer() {
                 { label: "Packages", href: "/#packages" },
                 { label: "Our Work", href: "/work" },
                 { label: "Contact", href: "/contact" },
+                { label: "Privacy Policy", href: "/privacy-policy" },
+                { label: "Terms & Conditions", href: "/terms-and-conditions" },
               ].map((item) => (
                 <Link
                   key={item.href}
@@ -315,10 +317,6 @@ export function Footer() {
           <div className="flex items-center gap-3 flex-wrap justify-center sm:justify-end">
             <span>Founded by Krishna Gupta &amp; Prem Gupta</span>
             <span className="text-white/20" aria-hidden="true">|</span>
-            <nav className="flex items-center gap-3" aria-label="Legal navigation">
-              <Link href="/privacy-policy" className="text-[#A5A5A5] hover:text-[#E32636] transition-colors duration-200">Privacy Policy</Link>
-              <Link href="/terms-and-conditions" className="text-[#A5A5A5] hover:text-[#E32636] transition-colors duration-200">Terms &amp; Conditions</Link>
-            </nav>
             <span className="text-white/20" aria-hidden="true">|</span>
             <button
               type="button"
