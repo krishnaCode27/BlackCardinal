@@ -42,24 +42,36 @@ const SERVICES_LIST: ServiceItem[] = [
   },
   {
     num: "05",
-    title: "Website Development",
-    slug: "website-development",
-    shortDesc: "High-performance, modern conversion-focused sites",
+    title: "Google Ads",
+    slug: "google-ads",
+    shortDesc: "Focused search campaigns and enquiry tracking",
   },
   {
     num: "06",
-    title: "Branding & Graphic Design",
-    slug: "branding-graphic-design",
-    shortDesc: "Visual identity systems, logos & creative assets",
+    title: "Website Development",
+    slug: "web-development",
+    shortDesc: "High-performance, modern conversion-focused sites",
   },
   {
     num: "07",
+    title: "Branding & Graphic Design",
+    slug: "branding",
+    shortDesc: "Visual identity systems, logos & creative assets",
+  },
+  {
+    num: "08",
+    title: "Lead Generation",
+    slug: "lead-generation",
+    shortDesc: "Clearer paths from digital attention to enquiries",
+  },
+  {
+    num: "09",
     title: "Google Business Profile",
     slug: "google-business-profile",
     shortDesc: "Local presence, map ranking & business optimization",
   },
   {
-    num: "08",
+    num: "10",
     title: "NFC Google Review Solutions",
     slug: "nfc-google-review-solutions",
     shortDesc: "Frictionless customer review touchpoints & cards",
@@ -308,7 +320,7 @@ export function Header() {
                         OUR CORE DISCIPLINES
                       </span>
                       <span className="text-[11px] text-[#A5A5A5]">
-                        7 Strategic Capabilities
+                        10 Strategic Capabilities
                       </span>
                     </div>
 

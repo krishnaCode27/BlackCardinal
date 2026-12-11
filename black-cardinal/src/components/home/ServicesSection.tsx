@@ -22,20 +22,24 @@ type ServiceIconKey =
   | "social-media-marketing"
   | "influencer-marketing"
   | "seo"
-  | "website-development"
-  | "branding-graphic-design"
+  | "web-development"
+  | "branding"
   | "google-business-profile"
-  | "nfc-google-review-solutions";
+  | "nfc-google-review-solutions"
+  | "google-ads"
+  | "lead-generation";
 
 const SERVICE_ICONS: Record<ServiceIconKey, LucideIcon> = {
   "digital-marketing": TrendingUp,
   "social-media-marketing": Share2,
   "influencer-marketing": Megaphone,
   seo: Search,
-  "website-development": Monitor,
-  "branding-graphic-design": Palette,
+  "web-development": Monitor,
+  branding: Palette,
   "google-business-profile": MapPin,
   "nfc-google-review-solutions": Nfc,
+  "google-ads": Megaphone,
+  "lead-generation": TrendingUp,
 };
 
 const SERVICE_TAGS: Record<ServiceIconKey, string[]> = {
@@ -43,10 +47,12 @@ const SERVICE_TAGS: Record<ServiceIconKey, string[]> = {
   "social-media-marketing": ["Instagram", "Facebook", "Content"],
   "influencer-marketing": ["Creators", "Campaigns", "Partnerships"],
   seo: ["On-page SEO", "Technical", "Local SEO"],
-  "website-development": ["Web Design", "Development", "Performance"],
-  "branding-graphic-design": ["Brand Identity", "Logo", "Creatives"],
+  "web-development": ["Web Design", "Development", "Performance"],
+  branding: ["Brand Identity", "Logo", "Creatives"],
   "google-business-profile": ["Local SEO", "Maps", "Reviews"],
   "nfc-google-review-solutions": ["NFC", "Reviews", "Customer Journey"],
+  "google-ads": ["PPC", "Search Ads", "Tracking"],
+  "lead-generation": ["Landing Pages", "Enquiries", "Growth"],
 };
 
 const EASE = [0.22, 1, 0.36, 1] as const;

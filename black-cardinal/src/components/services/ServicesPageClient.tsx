@@ -28,44 +28,72 @@ const SERVICE_META = [
   {
     icon: TrendingUp,
     num: "01",
+    slug: "digital-marketing",
     title: "Digital Marketing",
     highlights: ["Marketing plan", "Online campaigns", "Customer research", "Results tracking"],
   },
   {
     icon: Share2,
     num: "02",
+    slug: "social-media-marketing",
     title: "Social Media Marketing",
     highlights: ["Post planning", "Captions and visuals", "Page updates", "Results checks"],
   },
   {
-    icon: Search,
+    icon: Users,
     num: "03",
+    slug: "influencer-marketing",
+    title: "Influencer Marketing",
+    highlights: ["Creator research", "Campaign briefs", "Content coordination", "Results review"],
+  },
+  {
+    icon: Search,
+    num: "04",
+    slug: "seo",
     title: "Search Engine Optimization",
     highlights: ["Website health", "Page improvements", "Search terms", "Local search"],
   },
   {
     icon: Code,
-    num: "04",
+    num: "05",
+    slug: "web-development",
     title: "Website Development",
     highlights: ["Mobile-friendly site", "Page design", "Online forms", "Site speed"],
   },
   {
     icon: Palette,
-    num: "05",
+    num: "06",
+    slug: "branding",
     title: "Branding & Graphic Design",
     highlights: ["Logo and colors", "Brand style", "Social graphics", "Marketing materials"],
   },
   {
     icon: MapPin,
-    num: "06",
+    num: "07",
+    slug: "google-business-profile",
     title: "Google Business Profile",
     highlights: ["Google Maps listing", "Hours and details", "Photos and updates", "Review replies"],
   },
   {
     icon: Smartphone,
-    num: "07",
+    num: "08",
+    slug: "nfc-google-review-solutions",
     title: "NFC Google Review Solutions",
     highlights: ["Tap-to-review card", "Google review link", "Branded design", "Setup guidance"],
+  },
+  {
+    icon: TrendingUp,
+    num: "09",
+    slug: "google-ads",
+    title: "Google Ads",
+    highlights: ["Campaign planning", "Ad copy", "Landing pages", "Enquiry tracking"],
+  },
+  {
+    icon: Layers,
+    num: "10",
+    slug: "lead-generation",
+    title: "Lead Generation",
+    highlights: ["Lead journeys", "Landing pages", "Contact paths", "Source tracking"],
   },
 ];
 
@@ -229,15 +257,7 @@ export function ServicesPageClient({ services }: ServicesPageClientProps) {
           {/* Asymmetric Services Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-6">
             {SERVICE_META.map((meta, index) => {
-              const serviceData = services.find((s) => s.slug === (
-                index === 0 ? "digital-marketing" :
-                index === 1 ? "social-media-marketing" :
-                index === 2 ? "seo" :
-                index === 3 ? "website-development" :
-                index === 4 ? "branding-graphic-design" :
-                index === 5 ? "google-business-profile" :
-                "nfc-google-review-solutions"
-              ));
+              const serviceData = services.find((s) => s.slug === meta.slug);
               const slug = serviceData?.slug || "digital-marketing";
               const IconComponent = meta.icon;
 

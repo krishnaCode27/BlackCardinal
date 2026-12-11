@@ -7,12 +7,12 @@ import { WhatsAppFloatingButton } from "@/components/ui/WhatsAppFloatingButton";
 import { siteConfig } from "@/config/site";
 import { ServiceWorkerRegistration } from "@/components/pwa/ServiceWorkerRegistration";
 import { services } from "@/config/services";
-import { faqs } from "@/config/faqs";
 
 const structuredData = [
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
+    "@id": `${siteConfig.url}/#business`,
     name: siteConfig.name,
     slogan: siteConfig.tagline,
     url: `${siteConfig.url}/`,
@@ -53,6 +53,7 @@ const structuredData = [
   {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": `${siteConfig.url}/#organization`,
     name: siteConfig.name,
     slogan: siteConfig.tagline,
     url: `${siteConfig.url}/`,
@@ -63,6 +64,7 @@ const structuredData = [
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": `${siteConfig.url}/#website`,
     name: siteConfig.name,
     url: `${siteConfig.url}/`,
     inLanguage: "en-IN",
@@ -70,29 +72,31 @@ const structuredData = [
 ];
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://blackcardinal.in"),
+  metadataBase: new URL(siteConfig.url),
   manifest: "/site.webmanifest",
   title: {
-    default: "Black Cardinal - Digital Marketing Agency Morena",
+    default: "Digital Marketing Agency in Morena | Black Cardinal",
     template: "%s | Black Cardinal",
   },
-  description: siteConfig.description,
+  description: "Black Cardinal is a digital marketing agency in Morena helping businesses grow with SEO, social media marketing, Google Ads, website development and result-driven digital strategies.",
   applicationName: "Black Cardinal",
   keywords: [
     "Black Cardinal",
-    "Digital Marketing Agency Morena",
-    "Digital Marketing Morena",
-    "SEO Agency Morena",
-    "Social Media Marketing Morena",
-    "Website Development Morena",
-    "Branding Agency Morena",
+    "Digital Marketing Agency in Morena",
+    "Best Digital Marketing Agency in Morena",
+    "Digital Marketing Company in Morena",
+    "SEO Company in Morena",
+    "SEO Services in Morena",
+    "Website Development Company in Morena",
+    "Social Media Marketing Agency in Morena",
+    "Google Ads Agency in Morena",
+    "Branding Agency in Morena",
   ],
   robots: { index: true, follow: true },
-  other: { "google-site-verification": "TODO_REPLACE_WITH_SEARCH_CONSOLE_TOKEN" },
   openGraph: {
-    title: "Black Cardinal - Digital Marketing Agency Morena",
-    description: "Lead Without Following. Digital marketing, branding, SEO and web development by Black Cardinal.",
-    url: "https://blackcardinal.in",
+    title: "Digital Marketing Agency in Morena | Black Cardinal",
+    description: "Black Cardinal helps businesses in Morena grow with SEO, social media marketing, Google Ads, website development and clear digital strategy.",
+    url: siteConfig.url,
     siteName: "Black Cardinal",
     type: "website",
     locale: "en_IN",
@@ -100,8 +104,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Black Cardinal - Digital Marketing Agency Morena",
-    description: "Lead Without Following. We build brands and drive digital growth.",
+    title: "Digital Marketing Agency in Morena | Black Cardinal",
+    description: "Lead Without Following. Digital marketing, SEO, social media, Google Ads and web development for businesses in Morena.",
     images: ["/opengraph-image"],
   },
   icons: {

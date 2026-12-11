@@ -18,7 +18,7 @@ const fadeUp = {
 
 export function HeroSection() {
   const reduceMotion = useReducedMotion();
-  const headlineWords = ["Make", "your", "brand", "impossible", "to", "ignore"];
+  const headlineWords = ["Digital", "Marketing", "Agency", "in", "Morena", "That", "Helps", "Businesses", "Grow"];
 
   return (
     <section className="hero-section" id="home" aria-label="Black Cardinal Hero">
@@ -42,14 +42,15 @@ export function HeroSection() {
 
           <motion.h1
             className="hero-headline"
-            aria-label="Make your brand impossible to ignore"
+            aria-label="Digital Marketing Agency in Morena That Helps Businesses Grow"
             initial={reduceMotion ? false : "hidden"}
             animate="show"
             variants={fadeUp}
             custom={0.2}
           >
+            <span className="sr-only">Digital Marketing Agency in Morena That Helps Businesses Grow</span>
             <span className="hero-headline-line" aria-hidden="true">
-              {headlineWords.slice(0, 3).map((word, index) => (
+              {headlineWords.slice(0, 5).map((word, index) => (
                 <motion.span
                   className="hero-headline-word"
                   key={word}
@@ -62,7 +63,7 @@ export function HeroSection() {
               ))}
             </span>
             <span className="hero-headline-line hero-headline-accent" aria-hidden="true">
-              {headlineWords.slice(3).map((word, index) => (
+              {headlineWords.slice(5).map((word, index) => (
                 <motion.span
                   className="hero-headline-word"
                   key={word}
@@ -83,7 +84,7 @@ export function HeroSection() {
             animate="show"
             custom={0.34}
           >
-            We bring strategy, creativity and technology together to help ambitious brands build a stronger digital presence and grow with purpose.
+            Lead Without Following. Black Cardinal helps businesses in Morena grow through SEO, social media marketing, Google Ads, website development and clear digital strategy.
           </motion.p>
 
           <motion.div

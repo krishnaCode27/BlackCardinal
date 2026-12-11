@@ -3,9 +3,9 @@ import { services } from "@/config/services";
 import { ServicesPageClient } from "@/components/services/ServicesPageClient";
 
 export const metadata: Metadata = {
-  title: "Services — Digital Solutions & Creative Thinking",
+  title: "Digital Marketing Services in Morena | Black Cardinal",
   description:
-    "Explore influencer marketing, digital marketing, social media, SEO, website development, branding and local growth solutions from Black Cardinal.",
+    "Explore SEO, social media marketing, Google Ads, website development, branding, lead generation and other digital marketing services in Morena from Black Cardinal.",
   alternates: { canonical: "/services" },
 };
 
