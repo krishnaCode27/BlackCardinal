@@ -5,10 +5,8 @@ import { WhyChooseUsSection } from "@/components/home/WhyChooseUsSection";
 import { LocalSeoSection } from "@/components/home/LocalSeoSection";
 import { ServicesSection } from "@/components/home/ServicesSection";
 import { PackagesSection } from "@/components/home/PackagesSection";
-import { ProcessSection } from "@/components/home/ProcessSection";
-import { PortfolioSection } from "@/components/home/PortfolioSection";
-import { ComparisonSection } from "@/components/home/ComparisonSection";
 import { FaqSection } from "@/components/home/FaqSection";
+import { ClientsSection } from "@/components/home/ClientsSection";
 
 export const metadata: Metadata = {
   title: { absolute: "Digital Marketing Agency in Morena | Black Cardinal" },
@@ -32,14 +30,12 @@ export default function HomePage() {
   return (
     <>
       <HeroSection />
+      <ClientsSection />
+      <PackagesSection />
       <HowWeWorkSection />
       <WhyChooseUsSection />
       <LocalSeoSection />
       <ServicesSection />
-      <PackagesSection />
-      <ProcessSection />
-      <PortfolioSection />
-      <ComparisonSection />
       <FaqSection />
     </>
   );

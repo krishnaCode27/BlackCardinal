@@ -43,8 +43,6 @@ export const packages: PackagePlan[] = [
     ],
     bonus: "Physical QR Google review stand",
     cta: "Choose Growth",
-    highlight: true,
-    badge: "Most Popular",
   },
   {
     id: "complete",
@@ -64,8 +62,25 @@ export const packages: PackagePlan[] = [
     cta: "Choose Complete",
     badge: "Best Value",
   },
+  {
+    id: "instagram-growth",
+    name: "Instagram Growth",
+    price: 5000,
+    duration: "30 days",
+    tagline: "A complete month of Instagram content and management.",
+    features: [
+      "21 Instagram reels",
+      "7 Instagram creatives",
+      "Instagram account management for 1 month",
+      "Instagram only",
+    ],
+    bonus: "10 Instagram stories — FREE",
+    cta: "Start Instagram Growth",
+    highlight: true,
+    badge: "Recommended",
+  },
 ];
 
 export const packagesConfig = {
-  slotsNote: "Founding client pricing for our first clients. Prices will increase.",
+  slotsNote: "Monthly onboarding availability: 1 client slot remaining.",
 };

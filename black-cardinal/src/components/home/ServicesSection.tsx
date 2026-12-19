@@ -87,9 +87,18 @@ export function ServicesSection() {
             Influencer campaigns, SEO, social media marketing, website development, branding and local search support for businesses in Morena and Gwalior.
           </p>
           <span className="services-heading-rule" aria-hidden="true" />
+          <div className="services-highlights" aria-label="How our services work together">
+            <span>Strategy-first</span>
+            <span>Founder-led</span>
+            <span>Built for growth</span>
+          </div>
         </motion.div>
 
         <section className="services-directory" aria-label="Explore our services">
+          <div className="services-directory-head">
+            <span>CAPABILITIES / {String(services.length).padStart(2, "0")}</span>
+            <span>OPEN TO EXPLORE</span>
+          </div>
           {services.map((service, i) => {
             const IconComp = SERVICE_ICONS[service.slug as ServiceIconKey] ?? TrendingUp;
             const tags = SERVICE_TAGS[service.slug as ServiceIconKey] ?? [];

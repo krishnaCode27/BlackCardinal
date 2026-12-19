@@ -75,14 +75,16 @@
   box-shadow: 0 18px 42px rgba(0, 0, 0, 0.28);
 }
 
-.growth {
-  order: 1;
+.growth,
+.featured {
+  order: -1;
   border: 2px solid #e32636;
   background: linear-gradient(155deg, rgba(227, 38, 54, 0.105), rgba(255, 255, 255, 0.025) 45%);
   box-shadow: 0 12px 45px rgba(227, 38, 54, 0.12);
 }
 
-.growth:hover {
+.growth:hover,
+.featured:hover {
   transform: translateY(-5px);
   box-shadow: 0 20px 48px rgba(227, 38, 54, 0.2);
 }
@@ -307,7 +309,8 @@
     gap: 20px;
   }
 
-  .growth { order: 1; }
+  .growth,
+  .featured { order: -1; }
   .complete { order: 2; }
   .starter { order: 3; }
 }
@@ -319,16 +322,22 @@
   }
 
   .starter { order: 1; }
-  .growth {
-    order: 2;
+  .growth,
+  .featured {
+    order: -1;
     transform: scale(1.035);
     z-index: 1;
   }
 
-  .growth:hover {
+  .growth:hover,
+  .featured:hover {
     transform: scale(1.035) translateY(-5px);
   }
   .complete { order: 3; }
+
+  .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 699px) {
@@ -348,7 +357,8 @@
   }
 
   .card:hover,
-  .growth:hover {
+  .growth:hover,
+  .featured:hover {
     transform: none;
   }
 }

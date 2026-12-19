@@ -38,12 +38,11 @@ export function PackagesSection() {
 
         <div className={styles.grid}>
           {packages.map((plan, index) => {
-            const isGrowth = plan.id === "growth";
             const isComplete = plan.id === "complete";
             return (
               <motion.article
                 key={plan.id}
-                className={`${styles.card} ${isGrowth ? styles.growth : isComplete ? styles.complete : styles.starter}`}
+                className={`${styles.card} ${plan.highlight ? styles.featured : isComplete ? styles.complete : styles.starter}`}
                 aria-labelledby={`${plan.id}-heading`}
                 initial={reducedMotion ? false : { opacity: 0, filter: "blur(5px)" }}
                 whileInView={reducedMotion ? undefined : { opacity: 1, filter: "blur(0px)" }}
