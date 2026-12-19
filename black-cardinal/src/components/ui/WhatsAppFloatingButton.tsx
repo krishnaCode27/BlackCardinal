@@ -160,11 +160,6 @@ export function WhatsAppFloatingButton() {
     return () => document.removeEventListener("mousedown", handleClickOutside);
   }, [isOpen, closePopup]);
 
-  // Do not render on admin or authentication pages
-  if (pathname?.startsWith("/admin")) {
-    return null;
-  }
-
   return (
     <div
       ref={containerRef}

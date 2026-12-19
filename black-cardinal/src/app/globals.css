@@ -678,6 +678,31 @@ h1, h2, h3, h4, h5, h6,
     white-space: nowrap;
 }
 
+.client-instagram {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    max-width: 100%;
+    margin-top: 7px;
+    overflow: hidden;
+    color: #a8a8af;
+    font-family: var(--font-mono);
+    font-size: 9px;
+    letter-spacing: 0.2px;
+    text-overflow: ellipsis;
+    transition: color 0.3s ease;
+}
+
+.client-instagram span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.client-instagram:hover {
+    color: var(--client-accent);
+}
+
 .client-card-tag {
     flex: 0 0 auto;
     padding: 5px 7px;

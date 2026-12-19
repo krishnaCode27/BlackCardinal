@@ -5,7 +5,7 @@ A Next.js 16 / TypeScript / Tailwind CSS starter for a premium digital marketing
 ## Requirements
 - Node.js 20.9 or newer
 - npm
-- A Supabase project for persistent enquiries and admin authentication
+- A Supabase project for persistent enquiries
 - A Resend account for email notifications (optional until configured)
 
 ## Install and run
@@ -23,9 +23,7 @@ On Windows PowerShell, use `Copy-Item .env.example .env.local` instead of `cp`.
 2. Copy Project URL and anon/public key into `.env.local`.
 3. Copy the service role key into `SUPABASE_SERVICE_ROLE_KEY`. Keep this server-only.
 4. Run `supabase/migrations/001_initial.sql` in the Supabase SQL Editor.
-5. In Supabase Authentication, enable email/password sign-in and create your admin user manually.
-6. Set `ADMIN_EMAILS` to the admin email(s), comma-separated.
-7. Add the site URL to Supabase Auth URL Configuration.
+5. Add the site URL to Supabase Auth URL Configuration if using Supabase-hosted services.
 
 ## Configure Resend
 1. Verify a sending domain in Resend.
@@ -37,9 +35,6 @@ Without Supabase configuration, the enquiry API returns a clear configuration er
 
 ## WhatsApp
 Set `NEXT_PUBLIC_WHATSAPP_NUMBER` to the international number without `+`, spaces, or punctuation, e.g. `919876543210`. Do not use a personal number without permission.
-
-## Admin
-Visit `/admin/login`. Admin sign-in uses Supabase Auth. There is no public registration. Only emails in `ADMIN_EMAILS` can access the dashboard.
 
 ## Checks
 ```bash
@@ -56,4 +51,4 @@ Deploy the repository to Vercel and add the same environment variables in Projec
 - Add the official logo and approved portfolio images to `public/images`.
 - Set `NEXT_PUBLIC_SITE_URL` to your real domain.
 - Configure Supabase Auth redirect URLs and Resend sender domain.
-- Test enquiry submission and admin access with real credentials.
+- Test enquiry submission with a real form submission.

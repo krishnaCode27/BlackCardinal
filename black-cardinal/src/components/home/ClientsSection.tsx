@@ -2,49 +2,10 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { Handshake, MessageCircleMore, Target } from "lucide-react";
+import { Handshake, Instagram, MessageCircleMore, Target } from "lucide-react";
+import { clients, type Client } from "@/data/clients";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
-
-const clients = [
-  {
-    name: "Mast Paratha",
-    image: "/images/clients/mast-paratha.jpg",
-    accent: "#e8b23e",
-    imageClass: "client-logo-image client-logo-image--mast",
-    stageClass: "",
-  },
-  {
-    name: "Jai Ambe Fashion World",
-    image: "/images/clients/jai-ambe-fashion-world.png",
-    accent: "#f5c542",
-    imageClass: "client-logo-image client-logo-image--jai",
-    stageClass: "",
-  },
-  {
-    name: "Rajwade Hind",
-    image: "/images/clients/rajwade-hind.png",
-    accent: "#d7a63b",
-    imageClass: "client-logo-image client-logo-image--rajwade",
-    stageClass: "",
-  },
-  {
-    name: "Nanhe Kadam Morena",
-    image: "/images/clients/nanhe-kadam-morena.png",
-    accent: "#ef5b69",
-    imageClass: "client-logo-image client-logo-image--nanhe",
-    stageClass: "",
-  },
-  {
-    name: "Shri Banke Bihari Fast Food",
-    image: "/images/clients/shri-banke-bihari-fast-food.png",
-    accent: "#e99a54",
-    imageClass: "client-logo-image client-logo-image--banke",
-    stageClass: "client-logo-stage--light",
-  },
-];
-
-type Client = (typeof clients)[number];
 
 function ClientCard({ client, index }: { client: Client; index: number }) {
   return (
@@ -73,7 +34,21 @@ function ClientCard({ client, index }: { client: Client; index: number }) {
       </div>
 
       <div className="client-card-footer">
-        <h3>{client.name}</h3>
+        <div>
+          <h3>{client.name}</h3>
+          {client.instagram && (
+            <a
+              className="client-instagram"
+              href={`https://www.instagram.com/${client.instagram}/`}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Visit ${client.name} on Instagram`}
+            >
+              <Instagram size={12} strokeWidth={2} aria-hidden="true" />
+              <span>@{client.instagram}</span>
+            </a>
+          )}
+        </div>
         <span className="client-card-tag">PARTNER</span>
       </div>
     </motion.article>

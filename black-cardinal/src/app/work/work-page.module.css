@@ -1,0 +1,192 @@
+.clientSection {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 76px;
+  padding: 34px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  background:
+    radial-gradient(circle at 12% 0%, rgba(227, 38, 54, 0.13), transparent 34%),
+    linear-gradient(145deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.018));
+}
+
+.clientSection::before {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 70px 70px;
+  content: "";
+  mask-image: linear-gradient(to bottom, black, transparent 90%);
+  pointer-events: none;
+}
+
+.clientHeader,
+.clientGrid {
+  position: relative;
+  z-index: 1;
+}
+
+.clientHeader {
+  max-width: 650px;
+  margin-bottom: 28px;
+}
+
+.eyebrow {
+  color: #e32636;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.clientHeading {
+  margin: 12px 0 0;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: clamp(28px, 4vw, 46px);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.05;
+}
+
+.clientHeading span {
+  color: #ff5968;
+}
+
+.clientIntro {
+  max-width: 570px;
+  margin: 14px 0 0;
+  color: #a5a5a5;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.clientGrid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.clientCard {
+  overflow: hidden;
+  min-width: 0;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  background: rgba(8, 9, 11, 0.62);
+  transition: border-color 240ms ease, transform 240ms ease, box-shadow 240ms ease;
+}
+
+.clientCard:hover {
+  border-color: rgba(227, 38, 54, 0.55);
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.25);
+  transform: translateY(-5px);
+}
+
+.logoStage {
+  position: relative;
+  height: 170px;
+  overflow: hidden;
+  background: #090a0d;
+}
+
+.logoStageLight {
+  background: #fff;
+}
+
+.logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.cardMeta {
+  padding: 14px 13px 15px;
+}
+
+.cardMeta h3 {
+  overflow: hidden;
+  color: #f0f0f2;
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.25;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cardIndex {
+  display: block;
+  margin-bottom: 7px;
+  color: #777980;
+  font-family: var(--font-mono);
+  font-size: 8px;
+  letter-spacing: 0.12em;
+}
+
+.instagramLink {
+  display: inline-flex;
+  max-width: 100%;
+  margin-top: 8px;
+  overflow: hidden;
+  color: #ff737e;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.instagramLink:hover {
+  color: #fff;
+}
+
+.caseStudyHeading {
+  margin-bottom: 24px;
+}
+
+.caseStudyHeading span {
+  color: #e32636;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+}
+
+.caseStudyHeading h2 {
+  margin: 10px 0 0;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: clamp(25px, 3.2vw, 38px);
+  letter-spacing: -0.04em;
+}
+
+@media (max-width: 1100px) {
+  .clientGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .clientSection {
+    margin-bottom: 58px;
+    padding: 22px 16px;
+    border-radius: 18px;
+  }
+
+  .clientGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .logoStage {
+    height: 190px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .clientCard {
+    transition: none;
+  }
+
+  .clientCard:hover {
+    transform: none;
+  }
+}

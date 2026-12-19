@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { WorkGallery } from "@/components/work/WorkGallery";
 import { workItems } from "@/data/work";
+import { clients } from "@/data/clients";
+import styles from "./work-page.module.css";
 
 export const metadata: Metadata = {
   title: { absolute: "Our Work | Black Cardinal Digital Marketing Agency in Morena" },
@@ -16,13 +19,62 @@ export default function WorkPage() {
         <section aria-labelledby="work-heading" className="mb-10 sm:mb-14">
           <div className="section-label-wrap mb-4">
             <span className="section-label-bar" aria-hidden="true" />
-            <span className="section-label">SELECTED WORK</span>
+            <span className="section-label">OUR WORK</span>
           </div>
-          <h1 id="work-heading" className="font-display text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">Our Work</h1>
+          <h1 id="work-heading" className="font-display text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">Brands we help move forward.</h1>
           <p className="mt-4 max-w-2xl text-sm leading-7 text-[#A5A5A5] sm:text-base">
-            Screenshots, videos and products from our projects.
+            A closer look at the local businesses we partner with, plus selected
+            digital work as our case studies go live.
           </p>
         </section>
+
+        <section className={styles.clientSection} aria-labelledby="client-partners-heading">
+          <div className={styles.clientHeader}>
+            <span className={styles.eyebrow}>CLIENT PARTNERSHIPS / 05</span>
+            <h2 id="client-partners-heading" className={styles.clientHeading}>
+              Real brands. Real <span>partnerships.</span>
+            </h2>
+            <p className={styles.clientIntro}>
+              We work closely with ambitious local businesses to build a more
+              visible, consistent and trusted digital presence.
+            </p>
+          </div>
+
+          <div className={styles.clientGrid}>
+            {clients.map((client, index) => (
+              <article className={styles.clientCard} key={client.name}>
+                <div className={`${styles.logoStage} ${client.stageClass === "client-logo-stage--light" ? styles.logoStageLight : ""}`}>
+                  <Image
+                    src={client.image}
+                    alt={`${client.name} logo`}
+                    fill
+                    sizes="(max-width: 640px) 90vw, (max-width: 1100px) 42vw, 220px"
+                    className={`${styles.logo} ${client.imageClass}`}
+                  />
+                </div>
+                <div className={styles.cardMeta}>
+                  <span className={styles.cardIndex}>CLIENT / 0{index + 1}</span>
+                  <h3>{client.name}</h3>
+                  {client.instagram && (
+                    <a
+                      className={styles.instagramLink}
+                      href={`https://www.instagram.com/${client.instagram}/`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      @{client.instagram}
+                    </a>
+                  )}
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <div className={styles.caseStudyHeading}>
+          <span>CASE STUDIES</span>
+          <h2>Selected digital work</h2>
+        </div>
 
         <WorkGallery workItems={workItems} />
 
