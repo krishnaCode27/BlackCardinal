@@ -556,6 +556,31 @@ h1, h2, h3, h4, h5, h6,
     transform: translateY(-7px);
 }
 
+.client-card--featured {
+    border-color: rgba(43, 97, 183, 0.7);
+    box-shadow: 0 18px 55px rgba(21, 53, 108, 0.22), 0 0 28px rgba(43, 97, 183, 0.1);
+}
+
+.client-card--featured::before {
+    position: absolute;
+    top: 0;
+    left: 14px;
+    z-index: 3;
+    padding: 5px 8px;
+    color: #fff;
+    background: #2b61b7;
+    border-radius: 0 0 7px 7px;
+    content: "FEATURED CLIENT";
+    font-family: var(--font-mono);
+    font-size: 8px;
+    letter-spacing: 0.8px;
+}
+
+.client-card--featured:hover {
+    border-color: #4d8ce8;
+    box-shadow: 0 24px 70px rgba(21, 53, 108, 0.35), 0 0 34px rgba(43, 97, 183, 0.18);
+}
+
 .client-card:hover::after {
     left: 120%;
     opacity: 1;
@@ -650,6 +675,11 @@ h1, h2, h3, h4, h5, h6,
 
 .client-logo-image--banke {
     padding: 4px;
+    object-fit: contain;
+}
+
+.client-logo-image--brain {
+    padding: 6px;
     object-fit: contain;
 }
 

@@ -30,7 +30,7 @@ export default function WorkPage() {
 
         <section className={styles.clientSection} aria-labelledby="client-partners-heading">
           <div className={styles.clientHeader}>
-            <span className={styles.eyebrow}>CLIENT PARTNERSHIPS / 05</span>
+            <span className={styles.eyebrow}>CLIENT PARTNERSHIPS / {String(clients.length).padStart(2, "0")}</span>
             <h2 id="client-partners-heading" className={styles.clientHeading}>
               Real brands. Real <span>partnerships.</span>
             </h2>
@@ -42,7 +42,7 @@ export default function WorkPage() {
 
           <div className={styles.clientGrid}>
             {clients.map((client, index) => (
-              <article className={styles.clientCard} key={client.name}>
+              <article className={`${styles.clientCard}${client.featured ? ` ${styles.featuredClient}` : ""}`} key={client.name}>
                 <div className={`${styles.logoStage} ${client.stageClass === "client-logo-stage--light" ? styles.logoStageLight : ""}`}>
                   <Image
                     src={client.image}
@@ -55,6 +55,7 @@ export default function WorkPage() {
                 <div className={styles.cardMeta}>
                   <span className={styles.cardIndex}>CLIENT / 0{index + 1}</span>
                   <h3>{client.name}</h3>
+                  {client.featured && <span className={styles.featuredLabel}>HIGHLIGHTED CLIENT</span>}
                   {client.instagram && (
                     <a
                       className={styles.instagramLink}

@@ -10,7 +10,7 @@ const EASE = [0.22, 1, 0.36, 1] as const;
 function ClientCard({ client, index }: { client: Client; index: number }) {
   return (
     <motion.article
-      className="client-card"
+      className={`client-card${client.featured ? " client-card--featured" : ""}`}
       style={{ "--client-accent": client.accent } as React.CSSProperties}
       initial={{ opacity: 0, y: 34, scale: 0.97 }}
       whileInView={{ opacity: 1, y: 0, scale: 1 }}
@@ -49,7 +49,7 @@ function ClientCard({ client, index }: { client: Client; index: number }) {
             </a>
           )}
         </div>
-        <span className="client-card-tag">PARTNER</span>
+        <span className="client-card-tag">{client.featured ? "HIGHLIGHTED" : "PARTNER"}</span>
       </div>
     </motion.article>
   );
@@ -80,7 +80,7 @@ export function ClientsSection() {
             From food and fashion to retail and lifestyle, we work alongside
             businesses that are building something people can trust.
           </p>
-          <div className="clients-count">05 CLIENT PARTNERS &nbsp;•&nbsp; MORE TO COME</div>
+          <div className="clients-count">{String(clients.length).padStart(2, "0")} CLIENT PARTNERS &nbsp;•&nbsp; MORE TO COME</div>
         </motion.div>
 
         <div className="clients-grid">
