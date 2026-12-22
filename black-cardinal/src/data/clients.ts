@@ -10,6 +10,14 @@ export type Client = {
 
 export const clients: Client[] = [
   {
+    name: "The Brain Education Morena",
+    image: "/images/clients/the-brain-education-morena.png",
+    accent: "#2b61b7",
+    imageClass: "client-logo-image client-logo-image--brain",
+    stageClass: "client-logo-stage--light",
+    featured: true,
+  },
+  {
     name: "Mast Paratha",
     image: "/images/clients/mast-paratha.jpg",
     accent: "#e8b23e",
@@ -45,13 +53,5 @@ export const clients: Client[] = [
     accent: "#e99a54",
     imageClass: "client-logo-image client-logo-image--banke",
     stageClass: "client-logo-stage--light",
-  },
-  {
-    name: "The Brain Education Morena",
-    image: "/images/clients/the-brain-education-morena.png",
-    accent: "#2b61b7",
-    imageClass: "client-logo-image client-logo-image--brain",
-    stageClass: "client-logo-stage--light",
-    featured: true,
   },
 ];
