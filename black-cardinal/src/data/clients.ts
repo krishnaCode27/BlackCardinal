@@ -23,7 +23,7 @@ export const clients: Client[] = [
     accent: "#e8b23e",
     imageClass: "client-logo-image client-logo-image--mast",
     stageClass: "",
-    instagram: "mastparathafamily",
+    instagram: "mastparatha",
   },
   {
     name: "Jai Ambe Fashion World",
