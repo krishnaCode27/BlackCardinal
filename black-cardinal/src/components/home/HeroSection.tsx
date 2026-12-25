@@ -78,11 +78,21 @@ export function HeroSection() {
           </motion.h1>
 
           <motion.p
+            className="hero-tagline"
+            variants={fadeUp}
+            initial="hidden"
+            animate="show"
+            custom={0.32}
+          >
+            Make your brand <span>impossible to ignore.</span>
+          </motion.p>
+
+          <motion.p
             className="hero-body"
             variants={fadeUp}
             initial="hidden"
             animate="show"
-            custom={0.34}
+            custom={0.42}
           >
             Lead Without Following. Black Cardinal helps businesses in Morena grow through SEO, social media marketing, Google Ads, website development and clear digital strategy.
           </motion.p>
@@ -92,7 +102,7 @@ export function HeroSection() {
             variants={fadeUp}
             initial="hidden"
             animate="show"
-            custom={0.48}
+            custom={0.54}
           >
             <Link href="/contact" className="btn-primary hero-btn-cta">
               <span>Let&apos;s Talk</span>
@@ -110,7 +120,7 @@ export function HeroSection() {
             variants={fadeUp}
             initial="hidden"
             animate="show"
-            custom={0.6}
+            custom={0.66}
           >
             <div className="hero-badge-item">
               <span className="hero-badge-dot" />

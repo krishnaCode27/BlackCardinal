@@ -2013,6 +2013,32 @@ h1, h2, h3, h4, h5, h6,
   will-change: transform, opacity, filter;
 }
 
+.hero-tagline {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  color: #f2f2f4;
+  font-family: var(--font-display);
+  font-size: clamp(19px, 2vw, 27px);
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: -0.7px;
+  line-height: 1.2;
+}
+
+.hero-tagline::before {
+  flex: 0 0 32px;
+  width: 32px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--red), rgba(227, 38, 54, 0.1));
+  content: "";
+}
+
+.hero-tagline span {
+  color: var(--red);
+}
+
 .hero-body {
   max-width: 44ch;
   margin-top: 24px;
