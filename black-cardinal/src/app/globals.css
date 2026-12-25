@@ -556,6 +556,11 @@ h1, h2, h3, h4, h5, h6,
     transform: translateY(-7px);
 }
 
+.client-card:focus-visible {
+    outline: 2px solid var(--client-accent);
+    outline-offset: 4px;
+}
+
 .client-card--featured {
     border-color: rgba(43, 97, 183, 0.7);
     box-shadow: 0 18px 55px rgba(21, 53, 108, 0.22), 0 0 28px rgba(43, 97, 183, 0.1);
@@ -799,6 +804,169 @@ h1, h2, h3, h4, h5, h6,
 
 .clients-trust-point svg {
     color: var(--red);
+}
+
+.client-detail-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    background: rgba(3, 4, 6, 0.82);
+    backdrop-filter: blur(9px);
+}
+
+.client-detail-modal {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(210px, 0.8fr) minmax(0, 1.2fr);
+    width: min(760px, 100%);
+    max-height: min(680px, calc(100dvh - 40px));
+    overflow: auto;
+    background: linear-gradient(145deg, #181a20, #0d0f13);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 20px;
+    box-shadow: 0 28px 100px rgba(0, 0, 0, 0.58), 0 0 50px rgba(227, 38, 54, 0.09);
+}
+
+.client-detail-close {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    z-index: 2;
+    display: grid;
+    width: 34px;
+    height: 34px;
+    place-items: center;
+    color: #d7d7dc;
+    background: rgba(0, 0, 0, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 50%;
+    transition: background 0.25s ease, color 0.25s ease;
+}
+
+.client-detail-close:hover {
+    color: #fff;
+    background: var(--red);
+}
+
+.client-detail-logo {
+    position: relative;
+    min-height: 360px;
+    overflow: hidden;
+    background: #090a0d;
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.client-detail-logo.client-logo-stage--light {
+    background: #fff;
+}
+
+.client-detail-content {
+    padding: 42px 38px 36px;
+}
+
+.client-detail-eyebrow,
+.client-detail-services > span,
+.client-detail-quote > span {
+    color: var(--red);
+    font-family: var(--font-mono);
+    font-size: 9px;
+    letter-spacing: 1.4px;
+}
+
+.client-detail-content h2 {
+    max-width: 360px;
+    margin-top: 13px;
+    color: #f5f5f6;
+    font-family: var(--font-display);
+    font-size: clamp(26px, 4vw, 42px);
+    letter-spacing: -1.8px;
+    line-height: 1;
+}
+
+.client-detail-instagram {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 15px;
+    color: #ff737e;
+    font-family: var(--font-mono);
+    font-size: 11px;
+}
+
+.client-detail-instagram:hover {
+    color: #fff;
+}
+
+.client-detail-rating {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.client-detail-rating span {
+    color: #f1b53d;
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+.client-detail-rating strong {
+    color: #d7d7dc;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.client-detail-services {
+    margin-top: 25px;
+}
+
+.client-detail-services > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 10px;
+}
+
+.client-detail-services b {
+    padding: 6px 9px;
+    color: #d8d8dd;
+    font-size: 11px;
+    font-weight: 500;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 999px;
+}
+
+.client-detail-quote {
+    margin-top: 25px;
+    padding: 16px 17px;
+    color: #bcbcc2;
+    font-size: 13px;
+    line-height: 1.75;
+    background: rgba(255, 255, 255, 0.035);
+    border-left: 2px solid var(--red);
+}
+
+.client-detail-quote > span {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.client-detail-quote small {
+    display: block;
+    margin-top: 10px;
+    color: #777780;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.client-detail-pending {
+    margin-top: 26px;
+    color: #92929a;
+    font-size: 13px;
+    line-height: 1.7;
 }
 
 /* ABOUT */
@@ -6534,6 +6702,26 @@ a.contact-detail-card:hover {
 
   .client-logo-stage {
     height: 220px;
+  }
+
+  .client-detail-overlay {
+    padding: 12px;
+  }
+
+  .client-detail-modal {
+    grid-template-columns: 1fr;
+    max-height: calc(100dvh - 24px);
+  }
+
+  .client-detail-logo {
+    min-height: 220px;
+    max-height: 32vh;
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .client-detail-content {
+    padding: 28px 22px 26px;
   }
 }
 

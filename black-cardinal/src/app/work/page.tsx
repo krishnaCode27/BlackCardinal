@@ -70,6 +70,24 @@ export default function WorkPage() {
               </article>
             ))}
           </div>
+
+          <div className={styles.feedbackGrid}>
+            {clients.filter((client) => client.testimonialDraft && client.rating && client.services).map((client) => (
+              <article className={styles.feedbackCard} key={`${client.name}-feedback`}>
+                <div className={styles.feedbackTopline}>
+                  <span>CLIENT FEEDBACK DRAFT</span>
+                  <span className={styles.rating}><b>★★★★★</b> {client.rating?.toFixed(1)} / 5</span>
+                </div>
+                <h3>{client.name}</h3>
+                <p className={styles.feedbackText}>“{client.testimonialDraft}”</p>
+                <span className={styles.servicesLabel}>SERVICES USED</span>
+                <div className={styles.serviceTags}>
+                  {client.services?.map((service) => <span key={service}>{service}</span>)}
+                </div>
+                <small>Draft — confirm with the client before publishing as a final review.</small>
+              </article>
+            ))}
+          </div>
         </section>
 
         <div className={styles.caseStudyHeading}>

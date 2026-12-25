@@ -6,6 +6,9 @@ export type Client = {
   stageClass: string;
   featured?: boolean;
   instagram?: string;
+  rating?: number;
+  services?: string[];
+  testimonialDraft?: string;
 };
 
 export const clients: Client[] = [
@@ -24,6 +27,10 @@ export const clients: Client[] = [
     imageClass: "client-logo-image client-logo-image--mast",
     stageClass: "",
     instagram: "mastparatha",
+    rating: 4.6,
+    services: ["Reels", "Social media management"],
+    testimonialDraft:
+      "Black Cardinal ne hamare online presence ko zyada professional banane mein help ki. Team ne hamare brand ko samjha, communication clear rakhi aur poora process easy banaya. Overall experience kaafi accha raha.",
   },
   {
     name: "Jai Ambe Fashion World",
@@ -31,6 +38,8 @@ export const clients: Client[] = [
     accent: "#f5c542",
     imageClass: "client-logo-image client-logo-image--jai",
     stageClass: "",
+    rating: 4.9,
+    services: ["Google Profile optimization", "Instagram branding"],
   },
   {
     name: "Rajwade Hind",
@@ -39,6 +48,10 @@ export const clients: Client[] = [
     imageClass: "client-logo-image client-logo-image--rajwade",
     stageClass: "",
     instagram: "rajwade_hind",
+    rating: 4.8,
+    services: ["Social media management", "Reels", "Creatives", "Branding", "NFC Google review card"],
+    testimonialDraft:
+      "Black Cardinal ki team ne hamare brand ko ek fresh aur premium direction di. Unhone hamari requirements ko patiently samjha, time par updates diye aur humein apna business online confidently present karne mein help ki.",
   },
   {
     name: "Nanhe Kadam Morena",
@@ -46,6 +59,10 @@ export const clients: Client[] = [
     accent: "#ef5b69",
     imageClass: "client-logo-image client-logo-image--nanhe",
     stageClass: "",
+    rating: 4.9,
+    services: ["Social media management", "Reels", "Branding"],
+    testimonialDraft:
+      "Black Cardinal ke saath kaam karna bahut smooth raha. Team ne hamare business ko samjha aur aisa content create kiya jo customers ke liye friendly aur relevant feel hota hai. Unki consistency aur support ki hum appreciate karte hain.",
   },
   {
     name: "Shri Banke Bihari Fast Food",
@@ -53,5 +70,7 @@ export const clients: Client[] = [
     accent: "#e99a54",
     imageClass: "client-logo-image client-logo-image--banke",
     stageClass: "client-logo-stage--light",
+    rating: 5,
+    services: ["Digital menu"],
   },
 ];
