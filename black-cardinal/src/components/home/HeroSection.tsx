@@ -18,7 +18,7 @@ const fadeUp = {
 
 export function HeroSection() {
   const reduceMotion = useReducedMotion();
-  const headlineWords = ["Digital", "Marketing", "Agency", "in", "Morena", "That", "Helps", "Businesses", "Grow"];
+  const headlineWords = ["Digital", "Marketing", "Agency", "That", "Helps", "Businesses", "Grow"];
 
   return (
     <section className="hero-section" id="home" aria-label="Black Cardinal Hero">
@@ -42,13 +42,13 @@ export function HeroSection() {
 
           <motion.h1
             className="hero-headline"
-            aria-label="Digital Marketing Agency in Morena That Helps Businesses Grow"
+            aria-label="Digital Marketing Agency That Helps Businesses Grow"
             initial={reduceMotion ? false : "hidden"}
             animate="show"
             variants={fadeUp}
             custom={0.2}
           >
-            <span className="sr-only">Digital Marketing Agency in Morena That Helps Businesses Grow</span>
+            <span className="sr-only">Digital Marketing Agency That Helps Businesses Grow</span>
             <span className="hero-headline-line" aria-hidden="true">
               {headlineWords.slice(0, 5).map((word, index) => (
                 <motion.span
@@ -94,7 +94,7 @@ export function HeroSection() {
             animate="show"
             custom={0.42}
           >
-            Lead Without Following. Black Cardinal helps businesses in Morena grow through SEO, social media marketing, Google Ads, website development and clear digital strategy.
+            Lead Without Following. Black Cardinal helps ambitious businesses grow through SEO, social media marketing, Google Ads, website development and clear digital strategy.
           </motion.p>
 
           <motion.div
