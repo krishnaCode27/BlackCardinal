@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { HeroSection } from "@/components/home/HeroSection";
 import { HowWeWorkSection } from "@/components/home/HowWeWorkSection";
-import { WhyChooseUsSection } from "@/components/home/WhyChooseUsSection";
 import { LocalSeoSection } from "@/components/home/LocalSeoSection";
 import { ServicesSection } from "@/components/home/ServicesSection";
 import { PackagesSection } from "@/components/home/PackagesSection";
@@ -33,7 +32,6 @@ export default function HomePage() {
       <ClientsSection />
       <PackagesSection />
       <HowWeWorkSection />
-      <WhyChooseUsSection />
       <LocalSeoSection />
       <ServicesSection />
       <FaqSection />
